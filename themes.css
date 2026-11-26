@@ -1,0 +1,29 @@
+:root{--bg:#14110e;--panel:#201c17;--line:#3a342b;--text:#ece7de;--muted:#9a9285;--faint:#7d7566;--accent:#2563eb;--on-accent:#fff;--font:"Segoe UI",system-ui,sans-serif;--art:none;--glow:none}
+:root[data-theme="light"]{--bg:#f4f1ea;--panel:#ffffff;--line:#d8d1c3;--text:#26221c;--muted:#6d675e;--faint:#8f887c;--accent:#2563eb}
+:root[data-theme="cyberpunk"]{--bg:#0d0221;--panel:#1a0b38;--line:#ff2a6d;--text:#d1f7ff;--muted:#05d9e8;--faint:#7a6cc4;--accent:#fcee0a;--on-accent:#0d0221;--font:"Bahnschrift","Segoe UI",sans-serif;--glow:0 0 8px #ff2a6d,0 0 22px #05d9e866;--art:radial-gradient(ellipse at 15% 110%,#ff2a6d55,transparent 55%),radial-gradient(ellipse at 90% 95%,#05d9e844,transparent 50%),repeating-linear-gradient(90deg,transparent 0 59px,#05d9e812 59px 60px)}
+:root[data-theme="steampunk"]{--bg:#1f140b;--panel:#35230f;--line:#a9762f;--text:#f1dfb8;--muted:#c9a465;--faint:#9c7c4a;--accent:#d98c2b;--on-accent:#1f140b;--font:Georgia,"Times New Roman",serif;--glow:0 2px 10px #000a;--art:radial-gradient(circle at 50% 120%,#a9762f55,transparent 60%),repeating-radial-gradient(circle at 100% 100%,transparent 0 38px,#a9762f14 38px 41px),repeating-radial-gradient(circle at 0% 100%,transparent 0 52px,#a9762f10 52px 55px)}
+:root[data-theme="matrix"]{--bg:#000000;--panel:#03160a;--line:#0f6b2a;--text:#33ff66;--muted:#1fbf4c;--faint:#158a37;--accent:#7dffa0;--on-accent:#000;--font:Consolas,"Courier New",monospace;--glow:0 0 10px #33ff6699;--art:repeating-linear-gradient(0deg,transparent 0 3px,#33ff660a 3px 4px),radial-gradient(ellipse at 50% 115%,#0f6b2a66,transparent 60%)}
+:root[data-theme="synthwave"]{--bg:#1b1036;--panel:#2b1a52;--line:#7b4bc4;--text:#ffe3f6;--muted:#f78fd6;--faint:#a97bd0;--accent:#ff7edb;--on-accent:#1b1036;--glow:0 0 14px #ff7edb88;--art:linear-gradient(to top,#ff8b3955,#ff2e8833 25%,transparent 55%),repeating-linear-gradient(0deg,transparent 0 33px,#ff7edb14 33px 34px)}
+:root[data-theme="ocean"]{--bg:#06151f;--panel:#0d2636;--line:#1f5470;--text:#e2f6ff;--muted:#86c5de;--faint:#5b93ac;--accent:#22c1c3;--on-accent:#04222a;--art:linear-gradient(to top,#0e5a7a88,transparent 65%),radial-gradient(ellipse at 20% 105%,#22c1c333,transparent 50%)}
+:root[data-theme="light"]{--font:Montserrat,"Segoe UI",sans-serif}
+:root[data-theme="cyberpunk"]{--font:"Bahnschrift SemiCondensed",Bahnschrift,sans-serif}
+:root[data-theme="steampunk"]{--font:"Palatino Linotype",Georgia,serif}
+:root[data-theme="matrix"]{--font:"Cascadia Mono","Lucida Console",Consolas,monospace}
+:root[data-theme="synthwave"]{--font:Montserrat,"Trebuchet MS",sans-serif}
+:root[data-theme="ocean"]{--font:Candara,"Segoe UI",sans-serif}
+[data-theme="light"] #home h1{font-weight:300;letter-spacing:6px;text-transform:uppercase}
+[data-theme="cyberpunk"] #home h1{font-family:"Bahnschrift Condensed",Bahnschrift,Impact,sans-serif;font-size:62px;font-style:italic;text-transform:uppercase;letter-spacing:5px;text-shadow:3px 0 #ff2a6d,-3px 0 #05d9e8,0 0 18px #ff2a6d88}
+[data-theme="cyberpunk"] .sub,[data-theme="cyberpunk"] .label,[data-theme="cyberpunk"] .pill{text-transform:uppercase;letter-spacing:2px}
+[data-theme="steampunk"] #home h1{font-family:Almendra,"Palatino Linotype",serif;font-size:60px;font-weight:700;letter-spacing:3px;text-shadow:0 2px 0 #7a521c,0 4px 8px #000c}
+[data-theme="steampunk"] #home > .sub{font-family:Almendra,"Palatino Linotype",serif;font-style:italic;font-size:19px}
+[data-theme="steampunk"] .label,[data-theme="steampunk"] .pill{font-family:Almendra,"Palatino Linotype",serif;letter-spacing:1px}
+[data-theme="matrix"] #home h1{font-weight:400;letter-spacing:4px}
+[data-theme="matrix"] #home h1::before{content:"> "}
+[data-theme="matrix"] #home h1::after{content:"_";animation:blink 1s steps(1) infinite}
+[data-theme="matrix"] .label,[data-theme="matrix"] #home .sub,[data-theme="matrix"] .pill{text-shadow:0 0 6px #33ff6688}
+[data-theme="matrix"] .label{font-weight:400;font-size:14px}
+[data-theme="matrix"] .pill{border-radius:3px;text-transform:lowercase}
+[data-theme="synthwave"] #home h1{font-weight:900;font-style:italic;font-size:54px;text-transform:uppercase;letter-spacing:4px;text-shadow:0 0 6px #fff8,0 0 18px #ff7edb,0 0 38px #ff2e88}
+[data-theme="synthwave"] #home > .sub{font-family:"Segoe Script","Ink Free",cursive;font-size:18px}
+[data-theme="ocean"] #home h1{font-family:Lora,"Sitka Display",Georgia,serif;font-style:italic;font-weight:500}
+@keyframes blink{50%{opacity:0}}

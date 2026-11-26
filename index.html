@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14110e">
+<title>Nexus Hub</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="home">
+  <h1>Nexus Hub</h1>
+  <p class="sub">Bring your Ai Psychosis to life</p>
+  <div class="grid" id="grid"></div>
+  <div class="foot">
+    <span class="hint" id="hint"></span>
+    <div class="tools">
+      <div class="themewrap"><button class="pill" id="themebtn">Theme</button><div id="themes" hidden></div></div>
+      <button class="pill" id="editbtn">Edit</button>
+    </div>
+    <div class="tools" id="backup" hidden>
+      <button class="pill" id="import">Load backup</button>
+      <button class="pill" id="export">Save backup</button>
+    </div>
+    <p class="sub" id="tapsub">Tap a picture to open it.</p>
+  </div>
+</div>
+<div id="modal" hidden><div class="box">
+  <b id="mtitle">Add</b>
+  <div id="presetwrap"><label>Quick add</label><div class="presets" id="presets"></div></div>
+  <label for="f-name">Name</label><input id="f-name" autocomplete="off">
+  <label for="f-url">Chat address</label><input id="f-url" type="url" autocomplete="off" autocapitalize="off">
+  <div id="err"></div>
+  <div class="row">
+    <button class="b go" id="m-save">Save</button>
+    <button class="b" id="m-pic">Picture</button>
+    <button class="b" id="m-cancel">Cancel</button>
+    <button class="b del" id="m-del">Remove</button>
+  </div>
+  <div class="row" id="moverow">
+    <button class="b" id="m-left">&#8592; Move earlier</button>
+    <button class="b" id="m-right">Move later &#8594;</button>
+  </div>
+</div></div>
+<input type="file" id="picfile" accept="image/*" hidden>
+<input type="file" id="backupfile" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body></html>
